@@ -1,0 +1,7 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+Aarav,Sharma,150,true,2027-01-10,2027-01-12,Breakfast
+Simran,Kaur,300,false,2027-02-01,2027-02-05,Parking
+Rohan,Verma,1,true,2027-03-15,2027-03-16,None
+Priya,Singh,99999,false,2027-04-20,2027-04-30,Airport pickup
+Anika,D'Souza,500,true,2027-05-01,2027-05-02,Late checkout
+Jose,Garcia-Lopez,750,false,2027-06-10,2027-06-14,Extra bed
