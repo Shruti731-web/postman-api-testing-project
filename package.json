@@ -1,0 +1,15 @@
+{
+  "name": "postman-api-testing-project",
+  "version": "1.0.0",
+  "description": "Postman and Newman API test suite for the Restful Booker service",
+  "scripts": {
+    "test": "newman run postman/Restful_Booker_API_Tests.postman_collection.json -e postman/Restful_Booker.postman_environment.json --folder \"01 Health Check\" --folder \"02 Authentication\" --folder \"03 Booking CRUD\" --folder \"04 Negative and Security\" -r cli,htmlextra,junit --reporter-htmlextra-export reports/api-test-report.html --reporter-htmlextra-title \"Restful Booker API Test Report\" --reporter-junit-export reports/junit-report.xml",
+    "test:smoke": "newman run postman/Restful_Booker_API_Tests.postman_collection.json -e postman/Restful_Booker.postman_environment.json --folder \"01 Health Check\" --folder \"02 Authentication\" -r cli",
+    "test:data": "newman run postman/Restful_Booker_API_Tests.postman_collection.json -e postman/Restful_Booker.postman_environment.json --folder \"05 Data Driven\" -d data/bookings.csv -r cli,htmlextra --reporter-htmlextra-export reports/data-driven-report.html --reporter-htmlextra-title \"Data Driven Report\"",
+    "test:all": "npm run test && npm run test:data"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
